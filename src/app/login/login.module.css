@@ -1,0 +1,41 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px 18px;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.card {
+  width: min(100%, 430px);
+  padding: 36px;
+  border: 1px solid #e1e6ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgb(20 35 65 / 7%);
+}
+
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 30px; }
+.mark { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 12px; background: #1d4ed8; color: white; font-weight: 800; }
+.brandName { font-size: 14px; font-weight: 750; }
+.brandCaption { margin-top: 3px; color: #758096; font-size: 12px; }
+.eyebrow { margin: 0 0 8px; color: #2454ba; font-size: 11px; font-weight: 750; letter-spacing: .14em; }
+.title { margin: 0; font-size: 27px; letter-spacing: -.04em; }
+.description { margin: 9px 0 23px; color: #657087; font-size: 14px; line-height: 1.6; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 10px; background: #f1f4f8; }
+.tab { min-height: 38px; border: 0; border-radius: 7px; color: #69758b; background: transparent; font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
+.tabActive { color: #172033; background: white; box-shadow: 0 1px 3px #18233a1c; }
+.form { display: grid; gap: 15px; margin-top: 21px; }
+.field { display: grid; gap: 7px; color: #344057; font-size: 12px; font-weight: 650; }
+.input { width: 100%; height: 44px; padding: 0 12px; border: 1px solid #d9dfeb; border-radius: 8px; outline: none; background: #fff; color: #172033; font: inherit; font-size: 14px; }
+.input:focus { border-color: #4774d1; box-shadow: 0 0 0 3px #dce7ff; }
+.submit { min-height: 45px; margin-top: 3px; border: 0; border-radius: 8px; background: #1d4ed8; color: white; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.submit:hover { background: #1943bb; }
+.submit:disabled { opacity: .65; cursor: wait; }
+.notice { min-height: 20px; margin: 14px 0 0; color: #a32626; font-size: 13px; line-height: 1.5; }
+.privacy { margin: 18px 0 0; color: #7a8496; font-size: 11px; line-height: 1.6; }
+.back { display: block; margin-top: 20px; color: #52627e; font-size: 12px; text-align: center; text-decoration: none; }
+.back:hover { color: #1d4ed8; }
+
+@media (max-width: 480px) { .card { padding: 27px 22px; } }

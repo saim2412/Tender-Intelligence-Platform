@@ -1,0 +1,8 @@
+.next
+.next-*
+.npm-cache
+work
+uploads
+.env*
+!.env.example
+tsconfig.tsbuildinfo
